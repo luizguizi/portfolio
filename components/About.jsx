@@ -7,8 +7,7 @@ const About = () => {
         <div className={styles.content}>
         <div className={styles.intro}>
         <h3>Luiz Guilherme</h3>
-        <p>     24 anos, natural de Curitiba, Paraná. atualmente estou cursando CST em Análise e desenvolvimento de sistemas, em paralelo estudo programação front-end, buscando sempre estar atualizado diante as tecnologias e boas práticas que situam ao front-end.</p>
-       </div>
+Formado em Análise e Desenvolvimento de Sistemas, entusiasta de tecnologia, automação e melhoria contínua, com foco em criar soluções que gerem eficiência e valor.       </div>
        <div className={styles.sides}>
               <div className={styles.aside1}>
                 <div className={styles.logoside01}></div>
@@ -20,7 +19,7 @@ const About = () => {
               <div className={styles.formationside}>
                 <h2>Análise e Des. de Sistemas</h2>
                 <p>Universidade Santa Cruz, Curitiba.</p>
-                <p>previsão de conclusão jullho/2025</p>
+                <p>Janeiro/2023 a Dezembro/2025</p>
               </div>              
               </div>
         <div className={styles.aside2}>

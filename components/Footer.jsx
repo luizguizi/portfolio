@@ -5,7 +5,7 @@ const Footer = () => {
   return (
     <div className={styles.bgFooter}> 
       
-     <span>Create by: L. Guilherme Guizi • 2025</span> 
+     <span>Since • 2026</span> 
       
       
       </div>
